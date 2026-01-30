@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+*.egg-info/
+
+# Conda
+*.conda
+*.lock
+
+# Data
+data/raw/
+data/processed/
+
+# Models / Checkpoints
+models/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
